@@ -15,10 +15,10 @@ export default function Navbar({ onOpenJoinModal, onOpenDonateModal }: NavbarPro
 
   const navLinks = [
     { name: "Home", href: "#hero" },
-    { name: "About POBA", href: "#about" },
-    { name: "Executive Team", href: "#leadership" },
-    { name: "Alumni Sets", href: "#sets" },
-    { name: "Projects & Impact", href: "#projects" },
+    { name: "About", href: "#about" },
+    { name: "Executives", href: "#leadership" },
+    { name: "Alumni", href: "#sets" },
+    { name: "Projects", href: "#projects" },
     { name: "Events", href: "#events" },
     { name: "Contact", href: "#contact" },
   ];
@@ -61,15 +61,7 @@ export default function Navbar({ onOpenJoinModal, onOpenDonateModal }: NavbarPro
               />
             </div>
             <div className="flex flex-col">
-              <span className="text-xl sm:text-2xl font-black tracking-tight text-emerald-900 leading-none">
-                P.O.B.A
-              </span>
-              <span className="text-xs sm:text-sm font-bold text-emerald-700 tracking-wide">
-                Pankshin Old Boys Association
-              </span>
-              <span className="text-[10px] text-amber-600 font-semibold uppercase tracking-wider">
-                Government College Pankshin
-              </span>
+             
             </div>
           </Link>
 
