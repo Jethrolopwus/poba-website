@@ -29,7 +29,7 @@ export default function Footer() {
                 />
               </div>
               <div>
-                <h3 className="text-xl font-black text-white tracking-tight">P.O.B.A</h3>
+                <h3 className="text-xl font-black text-white tracking-tight">POBA</h3>
                 <p className="text-xs text-amber-400 font-bold uppercase tracking-wider">
                   Pankshin Old Boys Association
                 </p>
