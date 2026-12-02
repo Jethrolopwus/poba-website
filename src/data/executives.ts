@@ -62,7 +62,7 @@ export const EXECUTIVES: Executive[] = [
     name: "Rev. Isa Mohammed Tongtep",
     title: "Clergy, Sports Administrator & Servant-Leader",
     role: "2nd National Vice President (VP2)",
-    image: "/Rev.jpeg",
+    image: "/rev.jpeg",
     location: "Plateau State, Nigeria",
     setOrClass: "Set 91 (Head Boy)",
     education: "B.A. Pastoral Theology | Public Administration | Sports Management (NIS, Lagos)",
