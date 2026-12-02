@@ -182,6 +182,23 @@ export default function ExecutiveModal({ executive, onClose }: ExecutiveModalPro
           )}
 
           {/* Key Attributes or Achievements */}
+          {executive.achievements && (
+            <div className="space-y-3">
+              <h4 className="text-base font-bold text-slate-900 flex items-center gap-2">
+                <Award className="w-4 h-4 text-emerald-700" />
+                Honours, Memberships &amp; Achievements
+              </h4>
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                {executive.achievements.map((item, idx) => (
+                  <div key={idx} className="p-2.5 bg-amber-50 text-slate-900 rounded-xl text-xs font-semibold flex items-center gap-2 border border-amber-200">
+                    <Award className="w-3.5 h-3.5 text-amber-600 shrink-0" />
+                    <span>{item}</span>
+                  </div>
+                ))}
+              </div>
+            </div>
+          )}
+
           {executive.keyAttributes && (
             <div className="space-y-3">
               <h4 className="text-base font-bold text-slate-900 flex items-center gap-2">

@@ -4,6 +4,7 @@ import React from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { Phone, Mail, MapPin, Heart, ShieldCheck, ArrowUp } from "lucide-react";
+import { EXECUTIVES } from "@/data/executives";
 
 export default function Footer() {
   const scrollToTop = () => {
@@ -78,23 +79,23 @@ export default function Footer() {
             <h4 className="text-xs font-bold uppercase tracking-wider text-white">
               Executive Directory
             </h4>
-            <ul className="space-y-2.5 text-xs text-slate-400">
-              <li className="border-b border-slate-900 pb-2">
-                <span className="font-semibold text-slate-200 block">Tersoo Aga, PhD</span>
-                <span className="text-[11px] text-amber-400">National President</span>
-              </li>
-              <li className="border-b border-slate-900 pb-2">
-                <span className="font-semibold text-slate-200 block">Rambon James Nimkwam</span>
-                <span className="text-[11px] text-emerald-400 block">Financial Secretary (Set 1992-1998)</span>
-                <span className="font-mono text-[11px] text-slate-300 block">Tel: 08033658311</span>
-                <span className="text-[10px] text-slate-400">No. 6t Dadin Kowa Last Gate, Jos</span>
-              </li>
-              <li>
-                <span className="font-semibold text-slate-200 block">Japheth Mafeng Pam</span>
-                <span className="text-[11px] text-emerald-400 block">Treasurer (Set 2004/2005 Head Boy)</span>
-                <span className="font-mono text-[11px] text-slate-300 block">Tel: 07039593950</span>
-                <span className="text-[10px] text-slate-400">Bukuru, Jos, Plateau State</span>
-              </li>
+            <ul className="space-y-2 text-xs text-slate-400">
+              {EXECUTIVES.map((exec, idx) => (
+                <li
+                  key={exec.id}
+                  className={idx < EXECUTIVES.length - 1 ? "border-b border-slate-900 pb-2" : ""}
+                >
+                  <span className="font-semibold text-slate-200 block">{exec.name}</span>
+                  <span className={`text-[11px] block ${exec.id === "president" ? "text-amber-400" : "text-emerald-400"}`}>
+                    {exec.role}
+                  </span>
+                  {exec.phone && (
+                    <span className="font-mono text-[11px] text-slate-300 block">
+                      Tel: {exec.phone}
+                    </span>
+                  )}
+                </li>
+              ))}
             </ul>
           </div>
 

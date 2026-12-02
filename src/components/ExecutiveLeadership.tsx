@@ -84,8 +84,8 @@ export default function ExecutiveLeadership({ onSelectExecutive }: ExecutiveLead
                 our primary duty remains giving back to the institution that shaped our lives.&rdquo;
               </p>
               <p className="text-slate-300 text-sm leading-relaxed">
-                &ldquo;Working side-by-side with our dedicated executive officers—our Financial Secretary, 
-                Rambon James Nimkwam, and our Treasurer, Japheth Mafeng Pam—we are executing strategic projects 
+                &ldquo;Working side-by-side with our dedicated National Executive Council—across our Vice Presidency, 
+                Secretariat, Financial, Treasury, Publicity, and Welfare portfolios—we are executing strategic projects 
                 ranging from modern laboratory revamping and solar energy installations to student scholarships 
                 and mentorship clinics. I urge every Old Boy to reconnect, register, and join hands in this historic journey.&rdquo;
               </p>
@@ -103,7 +103,7 @@ export default function ExecutiveLeadership({ onSelectExecutive }: ExecutiveLead
           </div>
         </div>
 
-        {/* Interactive 3-Executive Showcase */}
+        {/* Interactive Executive Council Showcase */}
         <div className="mt-16">
           <div className="text-center mb-8">
             <h3 className="text-2xl font-bold text-slate-900">
@@ -115,7 +115,7 @@ export default function ExecutiveLeadership({ onSelectExecutive }: ExecutiveLead
           </div>
 
           {/* Officers Selector Cards */}
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
             {EXECUTIVES.map((exec) => {
               const isSelected = exec.id === selectedId;
               return (
@@ -138,8 +138,8 @@ export default function ExecutiveLeadership({ onSelectExecutive }: ExecutiveLead
                         className="object-cover object-top"
                       />
                     </div>
-                    <div>
-                      <span className={`text-[10px] uppercase font-bold tracking-wider px-2 py-0.5 rounded ${
+                    <div className="min-w-0">
+                      <span className={`inline-block text-[10px] uppercase font-bold tracking-wider px-2 py-0.5 rounded ${
                         isSelected ? "bg-amber-400 text-emerald-950" : "bg-emerald-100 text-emerald-800"
                       }`}>
                         {exec.role}
@@ -226,6 +226,13 @@ export default function ExecutiveLeadership({ onSelectExecutive }: ExecutiveLead
                       <span className="font-semibold text-emerald-900">{currentExec.setOrClass}</span>
                     </div>
                   )}
+
+                  {currentExec.education && (
+                    <div className="flex items-start gap-2 text-slate-700">
+                      <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
+                      <span>{currentExec.education}</span>
+                    </div>
+                  )}
                 </div>
 
                 <button
@@ -258,124 +265,84 @@ export default function ExecutiveLeadership({ onSelectExecutive }: ExecutiveLead
                   ))}
                 </div>
 
-                {/* Specific details for Financial Secretary (Referees & Qualifications) */}
-                {currentExec.id === "finsec" && (
-                  <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-                    {/* Education */}
+                {/* Structured Credentials, Experience, Achievements & Referees */}
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                  {currentExec.qualifications && currentExec.qualifications.length > 0 && (
                     <div className="bg-white p-5 rounded-2xl border border-slate-200 space-y-3">
                       <h5 className="font-bold text-slate-900 text-sm flex items-center gap-2 text-emerald-800">
                         <GraduationCap className="w-4 h-4" />
-                        Qualifications Obtained
+                        Education &amp; Qualifications
                       </h5>
                       <ul className="text-xs space-y-2 text-slate-600">
-                        <li className="pb-1.5 border-b border-slate-100">
-                          <span className="font-semibold text-slate-800 block">Senior Secondary School Certificate</span>
-                          <span>Government College Pankshin (Sept 1992 – June 1998)</span>
-                        </li>
-                        <li className="pb-1.5 border-b border-slate-100">
-                          <span className="font-semibold text-slate-800 block">B.Sc. Economics Education (Eco Edu)</span>
-                          <span>University of Jos (Sept 2009 – Sept 2011)</span>
-                        </li>
-                        <li>
-                          <span className="font-semibold text-slate-800 block">Primary School Leaving Certificate</span>
-                          <span>Dadin Kowa Primary School Jos (Sept 1986 – July 1992)</span>
-                        </li>
+                        {currentExec.qualifications.map((q, idx) => (
+                          <li key={idx} className={idx < currentExec.qualifications!.length - 1 ? "pb-1.5 border-b border-slate-100" : ""}>
+                            <span className="font-semibold text-slate-800 block">{q.qualification}</span>
+                            <span>{q.institution} ({q.period})</span>
+                          </li>
+                        ))}
                       </ul>
                     </div>
+                  )}
 
-                    {/* Working Experience & Referees */}
+                  {currentExec.experiences && currentExec.experiences.length > 0 && (
                     <div className="bg-white p-5 rounded-2xl border border-slate-200 space-y-3">
                       <h5 className="font-bold text-slate-900 text-sm flex items-center gap-2 text-emerald-800">
                         <Briefcase className="w-4 h-4" />
-                        Executive Referees
+                        Roles &amp; Professional Experience
                       </h5>
-                      <ul className="text-xs space-y-2 text-slate-600">
-                        <li className="pb-1.5 border-b border-slate-100">
-                          <span className="font-semibold text-slate-800 block">Chief Nde John G. Gobak</span>
-                          <span className="text-[11px] text-slate-500">Former SSG Plateau State | Tel: 08037031564</span>
-                        </li>
-                        <li className="pb-1.5 border-b border-slate-100">
-                          <span className="font-semibold text-slate-800 block">Mr. Sunday Domchak</span>
-                          <span className="text-[11px] text-slate-500">ICT Directorate Unijos | Tel: 08035699188</span>
-                        </li>
-                        <li>
-                          <span className="font-semibold text-slate-800 block">Mrs. Kaneng Nyam Helen</span>
-                          <span className="text-[11px] text-slate-500">DFS PSSH | Tel: 08037030845</span>
-                        </li>
+                      <ul className="text-xs space-y-1.5 text-slate-600">
+                        {currentExec.experiences.map((exp, idx) => (
+                          <li key={idx}>• {exp}</li>
+                        ))}
                       </ul>
                     </div>
-                  </div>
-                )}
+                  )}
 
-                {/* Specific details for President (Publications & Memberships) */}
-                {currentExec.id === "president" && (
-                  <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                  {currentExec.achievements && currentExec.achievements.length > 0 && (
                     <div className="bg-white p-5 rounded-2xl border border-slate-200 space-y-3">
                       <h5 className="font-bold text-slate-900 text-sm flex items-center gap-2 text-emerald-800">
                         <Award className="w-4 h-4" />
-                        Professional Memberships
+                        Honours, Memberships &amp; Achievements
                       </h5>
                       <ul className="text-xs space-y-1.5 text-slate-600">
-                        <li>• Chairperson, Nigerian Mining and Geoscience Society (NMGS) Makurdi Chapter</li>
-                        <li>• Member, Council of Mining Engineers and Geoscientists (COMEG)</li>
-                        <li>• Member, Nigerian Society of Economic Geologists (NSEG)</li>
-                        <li>• Member, Geological Society of Africa (GSAf)</li>
-                        <li>• Committee for Gemological Curriculum, AMDC (African Union, Ethiopia)</li>
+                        {currentExec.achievements.map((item, idx) => (
+                          <li key={idx}>• {item}</li>
+                        ))}
                       </ul>
                     </div>
-                    <div className="bg-white p-5 rounded-2xl border border-slate-200 space-y-3">
-                      <h5 className="font-bold text-slate-900 text-sm flex items-center gap-2 text-emerald-800">
-                        <FileText className="w-4 h-4" />
-                        Key Appointments &amp; Research
-                      </h5>
-                      <ul className="text-xs space-y-1.5 text-slate-600">
-                        <li>• Lead Partner, Aga Geoscience Consulting</li>
-                        <li>• Pioneer Dean of Students Affairs &amp; HoD Geology, UAST Ihugh</li>
-                        <li>• Over 50 Publications in scientific books, journals &amp; technical reports</li>
-                        <li>• Technical Advisor to Benue Geo-Mining Company</li>
-                        <li>• Chair of Master Classes, Lagos Gold &amp; Gemstones Conferences</li>
-                      </ul>
-                    </div>
-                  </div>
-                )}
+                  )}
 
-                {/* Specific details for Treasurer (Japheth Mafeng Pam) */}
-                {currentExec.id === "treasurer" && (
-                  <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                  {currentExec.referees && currentExec.referees.length > 0 ? (
                     <div className="bg-white p-5 rounded-2xl border border-slate-200 space-y-3">
                       <h5 className="font-bold text-slate-900 text-sm flex items-center gap-2 text-emerald-800">
-                        <GraduationCap className="w-4 h-4" />
-                        College Leadership &amp; Education
+                        <Users className="w-4 h-4" />
+                        Executive Referees
                       </h5>
                       <ul className="text-xs space-y-2 text-slate-600">
-                        <li>
-                          <span className="font-semibold text-slate-800 block">Head Boy, Govt. College Pankshin</span>
-                          <span>POBA Set 2004/2005</span>
-                        </li>
-                        <li>
-                          <span className="font-semibold text-slate-800 block">Forestry Technology</span>
-                          <span>Specialized education in environmental &amp; forestry science</span>
-                        </li>
+                        {currentExec.referees.map((ref, idx) => (
+                          <li key={idx} className={idx < currentExec.referees!.length - 1 ? "pb-1.5 border-b border-slate-100" : ""}>
+                            <span className="font-semibold text-slate-800 block">{ref.name}</span>
+                            <span className="text-[11px] text-slate-500">{ref.title} | Tel: {ref.phone}</span>
+                          </li>
+                        ))}
                       </ul>
                     </div>
-                    <div className="bg-white p-5 rounded-2xl border border-slate-200 space-y-3">
-                      <h5 className="font-bold text-slate-900 text-sm flex items-center gap-2 text-emerald-800">
-                        <Briefcase className="w-4 h-4" />
-                        Agribusiness &amp; Location
-                      </h5>
-                      <ul className="text-xs space-y-2 text-slate-600">
-                        <li>
-                          <span className="font-semibold text-slate-800 block">Agricpreneur</span>
-                          <span>Commercial farming, agro-allied enterprise, and food security advocacy</span>
-                        </li>
-                        <li>
-                          <span className="font-semibold text-slate-800 block">Location &amp; Treasury Contact</span>
-                          <span>Bukuru, Jos, Plateau State, Nigeria | Tel: 07039593950</span>
-                        </li>
-                      </ul>
-                    </div>
-                  </div>
-                )}
+                  ) : (
+                    currentExec.keyAttributes && currentExec.keyAttributes.length > 0 && (
+                      <div className="bg-white p-5 rounded-2xl border border-slate-200 space-y-3">
+                        <h5 className="font-bold text-slate-900 text-sm flex items-center gap-2 text-emerald-800">
+                          <CheckCircle2 className="w-4 h-4" />
+                          Key Leadership Attributes
+                        </h5>
+                        <ul className="text-xs space-y-1.5 text-slate-600">
+                          {currentExec.keyAttributes.map((attr, idx) => (
+                            <li key={idx}>• {attr}</li>
+                          ))}
+                        </ul>
+                      </div>
+                    )
+                  )}
+                </div>
 
               </div>
 

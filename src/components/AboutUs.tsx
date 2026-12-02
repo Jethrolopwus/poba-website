@@ -285,53 +285,35 @@ export default function AboutUs({ onSelectExecutive }: AboutUsProps) {
                 Executive Officers Summary &amp; Portfolios
               </h4>
               
-              <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
-                {/* President Summary */}
-                <div className="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-2">
-                  <div className="flex items-center justify-between">
-                    <span className="font-bold text-slate-900 text-sm">Tersoo Aga, PhD</span>
-                    <span className="text-[11px] font-bold px-2 py-0.5 rounded bg-emerald-100 text-emerald-800">President</span>
+              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                {EXECUTIVES.map((exec) => (
+                  <div key={exec.id} className="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-2">
+                    <div className="flex items-start justify-between gap-2">
+                      <span className="font-bold text-slate-900 text-sm">{exec.name}</span>
+                      <span className="text-[11px] font-bold px-2 py-0.5 rounded bg-emerald-100 text-emerald-800 shrink-0">
+                        {exec.role}
+                      </span>
+                    </div>
+                    <ul className="text-xs text-slate-600 space-y-1.5 pt-1">
+                      <li>• <strong>Portfolio:</strong> {exec.title}</li>
+                      {exec.setOrClass && (
+                        <li>• <strong>Set:</strong> {exec.setOrClass}</li>
+                      )}
+                      {exec.education && (
+                        <li>• <strong>Education:</strong> {exec.education}</li>
+                      )}
+                      {exec.experiences?.slice(0, 2).map((exp, idx) => (
+                        <li key={idx}>• {exp}</li>
+                      ))}
+                      {exec.phone && (
+                        <li>• <strong>Phone:</strong> {exec.phone}</li>
+                      )}
+                      {exec.location && (
+                        <li>• <strong>Location:</strong> {exec.location}</li>
+                      )}
+                    </ul>
                   </div>
-                  <ul className="text-xs text-slate-600 space-y-1.5 pt-1">
-                    <li>• Lead Partner, Aga Geoscience Consulting</li>
-                    <li>• Assoc. Professor, University of Jos</li>
-                    <li>• Pioneer Dean of Students Affairs, UAST Ihugh</li>
-                    <li>• Chair, NMGS Makurdi Chapter; Member NSEG, COMEG, GSAf</li>
-                    <li>• 50+ publications, books, and lead conference papers</li>
-                  </ul>
-                </div>
-
-                {/* FinSec Summary */}
-                <div className="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-2">
-                  <div className="flex items-center justify-between">
-                    <span className="font-bold text-slate-900 text-sm">Rambon James Nimkwam</span>
-                    <span className="text-[11px] font-bold px-2 py-0.5 rounded bg-emerald-100 text-emerald-800">Financial Secretary</span>
-                  </div>
-                  <ul className="text-xs text-slate-600 space-y-1.5 pt-1">
-                    <li>• <strong>Set:</strong> 1992 – 1998 Senior Secondary School</li>
-                    <li>• <strong>Education:</strong> B.Sc. Eco Edu, University of Jos (2009–2011)</li>
-                    <li>• <strong>Primary:</strong> Dadin Kowa Primary School (1986–1992)</li>
-                    <li>• <strong>Experience:</strong> CEO Jahnan Venture; Plateau State Coop; Highland Bottling</li>
-                    <li>• <strong>Contact:</strong> 08033658311 | jamesrambon07@gmail.com</li>
-                    <li>• <strong>Location:</strong> Dadin Kowa Last Gate, Jos (Langtang North LGA)</li>
-                  </ul>
-                </div>
-
-                {/* Treasurer Summary */}
-                <div className="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-2">
-                  <div className="flex items-center justify-between">
-                    <span className="font-bold text-slate-900 text-sm">Japheth Mafeng Pam</span>
-                    <span className="text-[11px] font-bold px-2 py-0.5 rounded bg-emerald-100 text-emerald-800">Treasurer</span>
-                  </div>
-                  <ul className="text-xs text-slate-600 space-y-1.5 pt-1">
-                    <li>• <strong>Set:</strong> POBA Set 2004/2005 (Head Boy)</li>
-                    <li>• <strong>Discipline:</strong> Studied Forestry Technology</li>
-                    <li>• <strong>Profession:</strong> Agricpreneur &amp; Agribusiness Leader</li>
-                    <li>• <strong>Phone:</strong> 07039593950</li>
-                    <li>• <strong>Location:</strong> Bukuru, Jos, Plateau State, Nigeria</li>
-                    <li>• <strong>Role:</strong> Prudent financial management and alumni fund custodian</li>
-                  </ul>
-                </div>
+                ))}
               </div>
             </div>
           </div>
