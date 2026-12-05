@@ -58,6 +58,57 @@ export const EXECUTIVES: Executive[] = [
     ]
   },
   {
+    id: "vp1",
+    name: "Umar Faruk Usman",
+    title: "Registered Town Planner | Urban Development Specialist",
+    role: "1st National Vice President (VP1)",
+    image: "/vp1.jpeg",
+    email: "farukallahkyauta@gmail.com",
+    location: "Nasarawa LGA, Nasarawa State & Abuja (FCDA)",
+    tagline: "1st National Vice President (VP1) | Registered Town Planner at FCDA (Development Control)",
+    shortBio:
+      "Umar Faruk Usman serves as the 1st National Vice President (VP1) of POBA. Hailing from Nasarawa Local Government Area of Nasarawa State, he is a Registered Town Planner working with the Federal Capital Development Authority (FCDA) Development Control.",
+    fullBio: [
+      "Umar Faruk Usman serves as the 1st National Vice President (VP1) of the Pankshin Old Boys Association (POBA), bringing strong administrative leadership and professional excellence to the National Executive Council.",
+      "He hails from Nasarawa Local Government Area in Nasarawa State, Nigeria, and is a Registered Town Planner with extensive professional practice in urban planning and regulatory development.",
+      "He currently works with the Federal Capital Development Authority (FCDA) in the Department of Development Control, contributing to orderly urban growth, planning compliance, and sustainable city administration.",
+      "Umar Faruk Usman is a Member of the National Institute of Town Planners and a Member of the Teachers Registration Council of Nigeria (TRCN), reflecting his dual commitment to professional urban planning standards and educational excellence."
+    ],
+    keyAttributes: [
+      "1st National Vice President (VP1), POBA",
+      "Registered Town Planner",
+      "Member, National Institute of Town Planners",
+      "Member, Teachers Registration Council of Nigeria"
+    ],
+    qualifications: [
+      {
+        period: "Professional Registration",
+        qualification: "Registered Town Planner",
+        institution: "Town Planners Registration & Practice"
+      },
+      {
+        period: "Professional Body",
+        qualification: "Member, National Institute of Town Planners",
+        institution: "National Institute of Town Planners"
+      },
+      {
+        period: "Education Council",
+        qualification: "Member, Teachers Registration Council of Nigeria",
+        institution: "Teachers Registration Council of Nigeria"
+      }
+    ],
+    experiences: [
+      "1st National Vice President (VP1), Pankshin Old Boys Association (POBA)",
+      "Development Control Officer / Town Planner, Federal Capital Development Authority (FCDA)"
+    ],
+    achievements: [
+      "Registered Town Planner",
+      "Member, National Institute of Town Planners",
+      "Member, Teachers Registration Council of Nigeria",
+      "Serving at FCDA (Development Control)"
+    ]
+  },
+  {
     id: "vp2",
     name: "Rev. Isa Mohammed Tongtep",
     title: "Clergy, Sports Administrator & Servant-Leader",
