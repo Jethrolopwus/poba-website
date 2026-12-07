@@ -392,7 +392,7 @@ export const EXECUTIVES: Executive[] = [
     name: "Kopdorah Jerry Beduna",
     title: "Lecturer (English Unit) & Academic",
     role: "Welfare Secretary",
-    image: "/jerry.jpeg",
+    image: "/welfare.jpeg",
     location: "Barkin Ladi, Plateau State, Nigeria",
     education: "Master's Degree (2013) & Graduate of English (2005), University of Jos",
     tagline: "Welfare Secretary, POBA (2024 – Date) | Lecturer, Plateau State Polytechnic",
