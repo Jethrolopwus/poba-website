@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { X, CheckCircle2, Users, HeartHandshake, ShieldCheck, Copy, Check } from "lucide-react";
+import { X, CheckCircle2, Users, HeartHandshake } from "lucide-react";
 
 interface JoinModalProps {
   isOpen: boolean;
@@ -11,7 +11,6 @@ interface JoinModalProps {
 
 export default function JoinModal({ isOpen, type, onClose }: JoinModalProps) {
   const [submitted, setSubmitted] = useState(false);
-  const [copied, setCopied] = useState(false);
   const [formData, setFormData] = useState({
     fullName: "",
     phone: "",
@@ -27,12 +26,6 @@ export default function JoinModal({ isOpen, type, onClose }: JoinModalProps) {
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     setSubmitted(true);
-  };
-
-  const handleCopy = (text: string) => {
-    navigator.clipboard.writeText(text);
-    setCopied(true);
-    setTimeout(() => setCopied(false), 2000);
   };
 
   return (
@@ -219,16 +212,7 @@ export default function JoinModal({ isOpen, type, onClose }: JoinModalProps) {
                 </div>
                 <div className="flex justify-between items-center text-xs pt-1 border-t border-slate-200">
                   <span className="text-slate-500 font-medium">Account Number:</span>
-                  <div className="flex items-center gap-2">
-                    <span className="font-mono font-black text-sm text-emerald-900">2034981120</span>
-                    <button
-                      onClick={() => handleCopy("2034981120")}
-                      className="p-1 rounded bg-slate-200 hover:bg-slate-300 text-slate-700 transition-colors cursor-pointer"
-                      title="Copy account number"
-                    >
-                      {copied ? <Check className="w-3.5 h-3.5 text-emerald-600" /> : <Copy className="w-3.5 h-3.5" />}
-                    </button>
-                  </div>
+                  <span className="font-mono font-black text-sm text-emerald-900">xxxx</span>
                 </div>
               </div>
 

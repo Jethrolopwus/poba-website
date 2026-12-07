@@ -61,7 +61,7 @@ export default function Navbar({ onOpenJoinModal, onOpenDonateModal }: NavbarPro
               />
             </div>
             <div className="flex flex-col">
-             
+
             </div>
           </Link>
 

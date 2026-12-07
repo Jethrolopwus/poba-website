@@ -437,6 +437,37 @@ export const EXECUTIVES: Executive[] = [
       "Master's Degree Holder, University of Jos (2013)",
       "Academic Educator at Plateau State Polytechnic, Barkin Ladi"
     ]
+  },
+  {
+    id: "auditor",
+    name: "Cosmos Luetkerem Anlong",
+    title: "Judicial Service Professional | Plateau State Judiciary",
+    role: "Auditor General",
+    image: "/audit.jpeg",
+    location: "Plateau State, Nigeria",
+    tagline: "POBA Auditor General | Plateau State Judiciary",
+    shortBio:
+      "Cosmos Luetkerem Anlong serves as the Auditor General of POBA. Hailing from Plateau State, he works with the Plateau State Judiciary and brings diligence, integrity, and accountability to the association's financial oversight.",
+    fullBio: [
+      "Cosmos Luetkerem Anlong is a proud alumnus of Government College Pankshin and serves as the Auditor General of the Pankshin Old Boys Association (POBA).",
+      "Originally from Plateau State, he currently works with the Plateau State Judiciary, bringing discipline, institutional diligence, and a strong sense of fairness and transparency to his professional duties.",
+      "As POBA Auditor General, Cosmos is dedicated to upholding transparent financial oversight, accountability, and sound governance across the association's records and initiatives."
+    ],
+    keyAttributes: [
+      "POBA Auditor General",
+      "Alumnus of Government College Pankshin",
+      "Service with the Plateau State Judiciary",
+      "Commitment to Transparency & Financial Oversight"
+    ],
+    experiences: [
+      "Auditor General, Pankshin Old Boys Association (POBA)",
+      "Staff, Plateau State Judiciary"
+    ],
+    achievements: [
+      "Alumnus, Government College Pankshin",
+      "Serving Auditor General, POBA",
+      "Public Service with Plateau State Judiciary"
+    ]
   }
 ];
 
