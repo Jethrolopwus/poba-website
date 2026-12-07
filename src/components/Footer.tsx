@@ -22,11 +22,11 @@ export default function Footer() {
             <div className="flex items-center gap-3">
               <div className="relative w-12 h-12 rounded-full overflow-hidden border-2 border-amber-400 bg-white">
                 <Image
-                  src="/poba-logo.jpg"
+                  src="/poba-logo.png"
                   alt="POBA Logo"
                   fill
                   sizes="48px"
-                  className="object-cover"
+                  className="object-contain p-1"
                 />
               </div>
               <div>
@@ -115,7 +115,7 @@ export default function Footer() {
               </div>
               <div className="flex items-center gap-2">
                 <Phone className="w-4 h-4 text-amber-400 shrink-0" />
-                <span className="font-mono">08033658311 / 07039593950</span>
+                <span className="font-mono">08033658511 / 07039593950</span>
               </div>
               <div className="flex items-center gap-2">
                 <Mail className="w-4 h-4 text-amber-400 shrink-0" />

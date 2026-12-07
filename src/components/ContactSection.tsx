@@ -59,8 +59,8 @@ export default function ContactSection() {
               <div className="space-y-1.5 pt-2 text-xs text-slate-700">
                 <div className="flex items-center gap-2">
                   <Phone className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
-                  <a href="tel:+2348033658311" className="font-mono font-bold hover:text-emerald-800">
-                    +234 803 365 8311
+                  <a href="tel:+2348033658511" className="font-mono font-bold hover:text-emerald-800">
+                    +234 803 365 8511
                   </a>
                 </div>
                 <div className="flex items-center gap-2">

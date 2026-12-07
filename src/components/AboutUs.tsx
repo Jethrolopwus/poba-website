@@ -157,13 +157,13 @@ export default function AboutUs({ onSelectExecutive }: AboutUsProps) {
 
             <div className="lg:col-span-5 flex justify-center">
               <div className="relative w-full max-w-sm bg-white p-6 rounded-3xl border border-slate-200 shadow-xl text-center space-y-4">
-                <div className="relative w-44 h-44 mx-auto rounded-full overflow-hidden border-4 border-emerald-700 shadow-lg bg-emerald-50">
+                <div className="relative w-44 h-44 mx-auto rounded-full overflow-hidden border-4 border-emerald-700 shadow-lg bg-white">
                   <Image
-                    src="/poba-logo.jpg"
+                    src="/poba-logo.png"
                     alt="POBA Logo - Knowledge is Light"
                     fill
                     sizes="176px"
-                    className="object-cover"
+                    className="object-contain p-2"
                   />
                 </div>
                 <div>

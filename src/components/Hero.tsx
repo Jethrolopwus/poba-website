@@ -97,7 +97,7 @@ export default function Hero({ onOpenJoinModal }: HeroProps) {
               <div className="relative mx-auto w-40 h-40 sm:w-48 sm:h-48 rounded-full p-2 bg-gradient-to-tr from-amber-400 via-emerald-600 to-amber-300 shadow-xl">
                 <div className="relative w-full h-full rounded-full overflow-hidden bg-white border-4 border-emerald-900">
                   <Image
-                    src="/poba-logo.jpg"
+                    src="/poba-logo.png"
                     alt="POBA Official Emblem"
                     fill
                     sizes="(max-width: 640px) 160px, 192px"

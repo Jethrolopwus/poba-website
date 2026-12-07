@@ -228,7 +228,7 @@ export const EXECUTIVES: Executive[] = [
     title: "B.Sc. Economics Education | Business Executive",
     role: "National Financial Secretary",
     image: "/finsec.jpg",
-    phone: "+234 803 365 8311",
+    phone: "+234 803 365 8511",
     email: "jamesrambon07@gmail.com",
     location: "No. 6t Dadin Kowa Last Gate, Jos, Plateau State",
     setOrClass: "Set 1992 – 1998 (Senior Secondary School)",
@@ -480,7 +480,7 @@ export const COLLEGE_INFO = {
   location: "Pankshin, Plateau State, Nigeria",
   liaisonOffice: "Jos Liaison Secretariat, Plateau State",
   email: "info@poba.org.ng",
-  phone: "+234 803 365 8311 / 07039593950",
+  phone: "+234 803 365 8511 / 07039593950",
   mission:
     "To unite all alumni of Government College Pankshin in fostering lifelong brotherhood, championing academic and infrastructural excellence at our alma mater, and empowering the next generation through mentorship, scholarships, and sustainable development.",
   vision:
@@ -508,3 +508,39 @@ export const COLLEGE_INFO = {
     }
   ]
 };
+
+export interface BankAccount {
+  id: string;
+  bankName: string;
+  accountName: string;
+  accountNumber: string;
+  currency: string;
+  purpose: string;
+}
+
+export const POBA_BANK_ACCOUNTS: BankAccount[] = [
+  {
+    id: "general",
+    bankName: "First Bank Nigeria Limited",
+    accountName: "Pankshin Old Boys Association",
+    accountNumber: "2050026641",
+    currency: "NGN",
+    purpose: "General payment platform for set dues"
+  },
+  {
+    id: "usd",
+    bankName: "First Bank Nigeria Limited",
+    accountName: "Pankshin Old Boys Association (USD)",
+    accountNumber: "2050026737",
+    currency: "USD",
+    purpose: "Domiciliary account in US Dollars"
+  },
+  {
+    id: "endowment",
+    bankName: "First Bank Nigeria Limited",
+    accountName: "Pankshin Old Boys Association Endowment",
+    accountNumber: "2050026823",
+    currency: "NGN",
+    purpose: "Projects such as renovation of swimming pool, campus infrastructure, etc."
+  }
+];

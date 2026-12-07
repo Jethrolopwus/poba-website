@@ -1,7 +1,8 @@
 "use client";
 
 import React from "react";
-import { HeartHandshake, Zap, BookOpen, GraduationCap, Building2, CheckCircle2 } from "lucide-react";
+import { HeartHandshake, Zap, BookOpen, GraduationCap, Building2, Landmark } from "lucide-react";
+import { POBA_BANK_ACCOUNTS } from "@/data/executives";
 
 interface ProjectsImpactProps {
   onOpenDonateModal: () => void;
@@ -127,22 +128,48 @@ export default function ProjectsImpact({ onOpenDonateModal }: ProjectsImpactProp
         </div>
 
         {/* Accountability Banner */}
-        <div className="mt-14 bg-gradient-to-r from-emerald-900 via-emerald-950 to-slate-950 text-white rounded-3xl p-6 sm:p-8 flex flex-col md:flex-row items-center justify-between gap-6 shadow-xl">
-          <div className="space-y-2 text-center md:text-left">
-            <h4 className="text-xl font-bold text-white">
-              Absolute Financial Transparency &amp; Oversight
-            </h4>
-            <p className="text-xs sm:text-sm text-emerald-200 max-w-2xl">
-              All contributions and project disbursements are audited and managed under the strict joint supervision 
-              of the Financial Secretary and Treasurer with quarterly bank statement reconciliations published to the alumni.
-            </p>
+        <div className="mt-14 bg-gradient-to-r from-emerald-900 via-emerald-950 to-slate-950 text-white rounded-3xl p-6 sm:p-8 space-y-6 shadow-xl">
+          <div className="flex flex-col md:flex-row items-center justify-between gap-6">
+            <div className="space-y-2 text-center md:text-left">
+              <h4 className="text-xl font-bold text-white">
+                Absolute Financial Transparency &amp; Official First Bank Accounts
+              </h4>
+              <p className="text-xs sm:text-sm text-emerald-200 max-w-2xl">
+                All contributions and project disbursements are audited and managed under the strict joint supervision 
+                of the Financial Secretary and Treasurer with quarterly bank statement reconciliations published to the alumni.
+              </p>
+            </div>
+            <button
+              onClick={onOpenDonateModal}
+              className="shrink-0 px-6 py-3 rounded-xl bg-amber-400 hover:bg-amber-300 text-emerald-950 font-bold text-xs shadow-md transition-all cursor-pointer"
+            >
+              Donate / Pay Annual Dues
+            </button>
           </div>
-          <button
-            onClick={onOpenDonateModal}
-            className="shrink-0 px-6 py-3 rounded-xl bg-amber-400 hover:bg-amber-300 text-emerald-950 font-bold text-xs shadow-md transition-all cursor-pointer"
-          >
-            Donate / Pay Annual Dues
-          </button>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-4 pt-4 border-t border-emerald-800/60">
+            {POBA_BANK_ACCOUNTS.map((acct) => (
+              <div
+                key={acct.id}
+                className="bg-emerald-900/50 border border-emerald-700/50 rounded-2xl p-4 space-y-1.5"
+              >
+                <div className="flex items-center justify-between gap-2">
+                  <span className="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-amber-300">
+                    <Landmark className="w-3.5 h-3.5" />
+                    {acct.bankName}
+                  </span>
+                  <span className="px-2 py-0.5 rounded bg-amber-400 text-emerald-950 text-[10px] font-bold">
+                    {acct.currency}
+                  </span>
+                </div>
+                <div className="text-sm font-bold text-white">{acct.accountName}</div>
+                <div className="font-mono text-base font-black text-amber-300 tracking-wide">
+                  {acct.accountNumber}
+                </div>
+                <p className="text-[11px] text-emerald-200 leading-relaxed">{acct.purpose}</p>
+              </div>
+            ))}
+          </div>
         </div>
 
       </div>

@@ -36,7 +36,7 @@ export default function Navbar({ onOpenJoinModal, onOpenDonateModal }: NavbarPro
           <div className="flex items-center gap-5 text-xs text-emerald-200">
             <span className="flex items-center gap-1.5">
               <Phone className="w-3.5 h-3.5 text-amber-400" />
-              Secretariat: +234 803 365 8311 / 07039593950
+              Secretariat: +234 803 365 8511 / 07039593950
             </span>
             <span className="bg-emerald-900 px-2 py-0.5 rounded text-[11px] text-amber-300 font-medium">
               Plateau State, Nigeria
@@ -50,13 +50,13 @@ export default function Navbar({ onOpenJoinModal, onOpenDonateModal }: NavbarPro
         <div className="flex items-center justify-between h-20">
           {/* Logo & Association Name */}
           <Link href="#hero" className="flex items-center gap-3.5 group">
-            <div className="relative w-14 h-14 rounded-full overflow-hidden border-2 border-emerald-700 shadow-md group-hover:scale-105 transition-transform bg-emerald-50">
+            <div className="relative w-14 h-14 rounded-full overflow-hidden border-2 border-emerald-700 shadow-md group-hover:scale-105 transition-transform bg-white">
               <Image
-                src="/poba-logo.jpg"
+                src="/poba-logo.png"
                 alt="Pankshin Old Boys Association (POBA) Logo"
                 fill
                 sizes="56px"
-                className="object-cover"
+                className="object-contain p-1"
                 priority
               />
             </div>

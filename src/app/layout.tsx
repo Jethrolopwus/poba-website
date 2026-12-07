@@ -30,8 +30,8 @@ export const metadata: Metadata = {
     "Japheth Mafeng Pam"
   ],
   icons: {
-    icon: "/poba-logo.jpg",
-    apple: "/poba-logo.jpg",
+    icon: "/poba-logo.png",
+    apple: "/poba-logo.png",
   },
   openGraph: {
     title: "Pankshin Old Boys Association (POBA)",
@@ -40,7 +40,7 @@ export const metadata: Metadata = {
     siteName: "POBA",
     images: [
       {
-        url: "/poba-logo.jpg",
+        url: "/poba-logo.png",
         width: 800,
         height: 800,
         alt: "POBA Logo",
